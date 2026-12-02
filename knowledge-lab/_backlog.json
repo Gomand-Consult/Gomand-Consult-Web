@@ -1,6 +1,6 @@
 {
   "_comment": "Backlog éditorial du Knowledge Lab. Utilisé par la tâche planifiée qui publie 2 articles/semaine. Voir knowledge-lab/AUTOMATION.md pour le mode d'emploi complet. Rotation fixe des catégories : Branding & identité -> Stratégie & ROI -> Digitalisation -> PME & terrain -> (repeat). Ne pas réordonner manuellement sans mettre à jour 'rotation_index'.",
-  "rotation_index": 9,
+  "rotation_index": 10,
   "categories_order": [
     "Branding & identité",
     "Stratégie & ROI",
@@ -142,12 +142,14 @@
     },
     {
       "id": 14,
-      "status": "todo",
+      "status": "published",
       "category": "Stratégie & ROI",
-      "title": "KPIs marketing : les 5 indicateurs qu'un dirigeant de PME devrait suivre chaque mois (pas plus)",
+      "title": "KPIs marketing d'une PME : les 5 indicateurs à relever en décembre (pas plus)",
       "slug": "kpis-marketing-5-indicateurs-pme",
-      "angle": "Éviter la paralysie par les tableaux de bord surchargés. Sélectionner les 5 chiffres qui comptent vraiment pour piloter une PME de service au mois le mois.",
-      "cta_service": "services/plan-strategique"
+      "angle": "Bilan de fin d'année : cinq indicateurs (demandes entrantes, taux de transformation, coût d'acquisition client, récurrence/recommandation, visibilité Google dont rapport IA de Search Console), exemple chiffré fictif d'un cabinet d'architecture liégeois, tableur mensuel. Sources : Mailchimp, Google Search Central.",
+      "cta_service": "services/plan-strategique",
+      "published_date": "2026-12-02",
+      "type": "evergreen"
     },
     {
       "id": 15,
