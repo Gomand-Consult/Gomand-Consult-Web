@@ -1,6 +1,6 @@
 {
   "_comment": "Backlog éditorial du Knowledge Lab. Utilisé par la tâche planifiée qui publie 2 articles/semaine. Voir knowledge-lab/AUTOMATION.md pour le mode d'emploi complet. Rotation fixe des catégories : Branding & identité -> Stratégie & ROI -> Digitalisation -> PME & terrain -> (repeat). Ne pas réordonner manuellement sans mettre à jour 'rotation_index'.",
-  "rotation_index": 10,
+  "rotation_index": 11,
   "categories_order": [
     "Branding & identité",
     "Stratégie & ROI",
@@ -190,6 +190,17 @@
       "slug": "black-friday-pme-belge-participer-ou-non",
       "angle": "Angle saisonnier : Black Friday le 27 novembre 2026. Calcul de l'effet d'une remise sur la marge (exemple fictif), trois options (remise ciblée, offre sans rabais, abstention assumée), repères Test-Achats 2025, règle belge du prix antérieur sur 30 jours.",
       "cta_service": "services/plan-strategique"
+    },
+    {
+      "id": 19,
+      "status": "published",
+      "type": "actualite",
+      "published_date": "2026-12-09",
+      "category": "Digitalisation",
+      "title": "IA en PME : par où commencer quand une entreprise belge sur deux s'y est déjà mise ?",
+      "slug": "ia-pme-par-ou-commencer",
+      "angle": "Statbel (déc. 2026) : 50,3 % des entreprises belges de 10+ personnes utilisent l'IA (45,2 % pour 10-49). Méthode de démarrage : une tâche écrite, répétitive, sans données personnelles, test d'une semaine ; tableau des usages par niveau de risque ; rappel APD sur le RGPD. Exemple fictif d'un installateur de cuisines à Charleroi.",
+      "cta_service": "services/creation-site-web"
     }
   ]
 }
