@@ -1,6 +1,6 @@
 {
   "_comment": "Backlog éditorial du Knowledge Lab. Utilisé par la tâche planifiée qui publie 2 articles/semaine. Voir knowledge-lab/AUTOMATION.md pour le mode d'emploi complet. Rotation fixe des catégories : Branding & identité -> Stratégie & ROI -> Digitalisation -> PME & terrain -> (repeat). Ne pas réordonner manuellement sans mettre à jour 'rotation_index'.",
-  "rotation_index": 11,
+  "rotation_index": 12,
   "categories_order": [
     "Branding & identité",
     "Stratégie & ROI",
@@ -201,6 +201,17 @@
       "slug": "ia-pme-par-ou-commencer",
       "angle": "Statbel (déc. 2026) : 50,3 % des entreprises belges de 10+ personnes utilisent l'IA (45,2 % pour 10-49). Méthode de démarrage : une tâche écrite, répétitive, sans données personnelles, test d'une semaine ; tableau des usages par niveau de risque ; rappel APD sur le RGPD. Exemple fictif d'un installateur de cuisines à Charleroi.",
       "cta_service": "services/creation-site-web"
+    },
+    {
+      "id": 20,
+      "status": "published",
+      "type": "actualite",
+      "published_date": "2026-12-16",
+      "category": "PME & terrain",
+      "title": "Augmenter ses prix en janvier 2027 : comment l'annoncer à ses clients",
+      "slug": "augmenter-ses-prix-annoncer-clients",
+      "angle": "Indexation et inflation de fin 2026 : calculer la hausse poste par poste (exemple fictif d'un jardinier nivellois), seuil de perte de volume, qui prévenir par quel canal, message en cinq éléments, vérification des contrats.",
+      "cta_service": "services/plan-strategique"
     }
   ]
 }
