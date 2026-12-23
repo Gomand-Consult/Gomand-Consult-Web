@@ -1,6 +1,6 @@
 {
   "_comment": "Backlog éditorial du Knowledge Lab. Utilisé par la tâche planifiée qui publie 2 articles/semaine. Voir knowledge-lab/AUTOMATION.md pour le mode d'emploi complet. Rotation fixe des catégories : Branding & identité -> Stratégie & ROI -> Digitalisation -> PME & terrain -> (repeat). Ne pas réordonner manuellement sans mettre à jour 'rotation_index'.",
-  "rotation_index": 12,
+  "rotation_index": 13,
   "categories_order": [
     "Branding & identité",
     "Stratégie & ROI",
@@ -55,12 +55,14 @@
     },
     {
       "id": 5,
-      "status": "todo",
+      "status": "published",
       "category": "Branding & identité",
-      "title": "Charte graphique : ce qu'elle doit vraiment contenir pour être utile au quotidien",
+      "title": "Charte graphique de PME : ce qu'elle doit contenir pour servir vraiment",
       "slug": "charte-graphique-utile-au-quotidien",
-      "angle": "Beaucoup de chartes graphiques sont de jolis PDF jamais rouverts. Détailler ce qu'une charte doit inclure pour être un outil de travail réel : exemples d'usage concrets, ton de voix, do/don't visuels.",
-      "cta_service": "services/branding-identite-marque"
+      "angle": "Charte graphique de PME : sept éléments (logo, couleurs, polices, images, ton, exemples, mission), test des trente minutes, page de synthèse, propriétaire nommé, et page de consignes IA (WordStream, MarketingProfs). Angle saisonnier : calme de fin d'année pour la poser avant 2027. Exemple fictif d'un bureau d'architecture namurois.",
+      "cta_service": "services/branding-identite-marque",
+      "published_date": "2026-12-23",
+      "type": "evergreen"
     },
     {
       "id": 6,
