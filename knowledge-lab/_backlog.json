@@ -106,12 +106,14 @@
     },
     {
       "id": 10,
-      "status": "todo",
+      "status": "published",
       "category": "Stratégie & ROI",
-      "title": "Le tunnel de conversion d'une PME : où l'argent se perd vraiment",
+      "title": "Tunnel de conversion d'une PME : où l'argent se perd vraiment",
       "slug": "tunnel-conversion-pme-ou-argent-se-perd",
-      "angle": "Cartographier le parcours prospect → client en étapes simples et identifier où se situent statistiquement les plus grosses pertes pour une PME de service.",
-      "cta_service": "services/audit-marketing"
+      "angle": "Tunnel en quatre étapes (demande, échange, devis, signature), quatre fuites (délai de réponse, devis sans relance, refus non documenté, clients non recontactés), exemple fictif d'une entreprise de rénovation de salles de bain à Wavre, action pour la reprise de janvier. Sources : NP Digital (enquête, 500 marketeurs), Close (test de 25 entreprises).",
+      "cta_service": "services/audit-marketing",
+      "published_date": "2026-12-30",
+      "type": "evergreen"
     },
     {
       "id": 11,
